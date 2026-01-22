@@ -23,7 +23,7 @@ export class TucanLeaf extends HTMLElement {
 
       </style>
       <tucan-sec class="tucan_leaf"></tucan-sec>
-      <img class="tucan_leaf" src="../images/leaf.webp" alt="" srcset="" />
+      <img class="tucan_leaf" src="./images/leaf.webp" alt="" srcset="" />
       
     `
   }
